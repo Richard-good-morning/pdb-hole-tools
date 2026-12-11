@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.inp
+*_out.txt
+*_out.tsv
+*_out.sph
+*_solid.sos
+*_solid.vmd_plot
+*_rotated.pdb
+pdb_geometry.csv
+radius.png
+pdb-hole-tools.zip
